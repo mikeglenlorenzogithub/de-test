@@ -21,6 +21,9 @@
 2. Top 5 Freelancers
 ![alt text](https://github.com/mikeglenlorenzogithub/de-test/blob/main/data/img/top-5-freelancer.png)
 
+# Zapier Zap Automate Trigger
+![alt text](https://github.com/mikeglenlorenzogithub/de-test/blob/main/data/img/zapier-zap.png)
+
 # Details
 ## 1 Run API locally
 1. Open terminal under de-gig-test
