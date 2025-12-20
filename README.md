@@ -4,7 +4,7 @@
 1. Run mock up API locally using docker (provided by Gigradar)
 2. Ingest data from mock up API with pagination and optionally dump local for debugging
 3. Write the ingested data to Spreadsheets via API (following the schema from Gigradar)
-4. Use Zapier to detect records which the Status changes to READY compared to the previous ingestion state
+4. Use Zapier to detect records which the Status changes to READY
 5. Trigger message to Telegram via Zapier if referring to number 4 is detected (use token access given by Gigradar)
 6. Do not forget to include Agency Name, Freelancer Name, Freelancer Upwork Account Link, and Status
 7. Data Analysis:
